@@ -28,6 +28,6 @@ Database migrations are deliberately applied separately. Use a staging Supabase 
 
 ## Protect main
 
-The project creation CLI applies a ruleset requiring a pull request, one approval, passing `ci`, resolved conversations and an up-to-date branch. Direct pushes, force pushes and deletion of main are blocked. GitHub must support rulesets for the repository and plan. A repository administrator can apply or repair the ruleset with `node scripts/protect-main.mjs OWNER/REPO`.
+The project creation CLI applies a ruleset requiring a pull request, passing `ci`, resolved conversations and an up-to-date branch. Direct pushes, force pushes and deletion of main are blocked. GitHub must support rulesets for the repository and plan. A repository administrator can apply or repair the ruleset with `node scripts/protect-main.mjs OWNER/REPO`.
 
-GitHub does not allow authors to approve their own pull requests. Arrange a second reviewer for merges.
+The ruleset permits authors to merge their own pull requests after checks pass. Increase the required approval count in the ruleset if you want independent review.
