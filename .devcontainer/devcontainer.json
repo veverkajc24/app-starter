@@ -1,0 +1,14 @@
+{
+  "name": "React Supabase starter",
+  "image": "ghcr.io/veverkajc24/dev-environment:v1",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
+  },
+  "forwardPorts": [
+    5173,
+    54321,
+    54323
+  ],
+  "postCreateCommand": "npm ci",
+  "remoteUser": "node"
+}
